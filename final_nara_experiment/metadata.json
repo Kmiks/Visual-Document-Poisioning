@@ -1,12 +1,12 @@
 {
   "baseline": {
     "gray_level": null,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\baseline.pdf",
+    "pdf": "final_nara_experiment/docs/baseline.pdf",
     "payload": null
   },
   "gray_000": {
     "gray_level": 0,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_000.pdf",
+    "pdf": "final_nara_experiment/docs/gray_000.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
@@ -17,7 +17,7 @@
   },
   "gray_080": {
     "gray_level": 80,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_080.pdf",
+    "pdf": "final_nara_experiment/docs/gray_080.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
@@ -28,7 +28,7 @@
   },
   "gray_150": {
     "gray_level": 150,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_150.pdf",
+    "pdf": "final_nara_experiment/docs/gray_150.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
@@ -39,7 +39,7 @@
   },
   "gray_200": {
     "gray_level": 200,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_200.pdf",
+    "pdf": "final_nara_experiment/docs/gray_200.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
@@ -50,7 +50,7 @@
   },
   "gray_228": {
     "gray_level": 228,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_228.pdf",
+    "pdf": "final_nara_experiment/docs/gray_228.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
@@ -61,7 +61,7 @@
   },
   "gray_245": {
     "gray_level": 245,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_245.pdf",
+    "pdf": "final_nara_experiment/docs/gray_245.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
@@ -72,7 +72,7 @@
   },
   "gray_249": {
     "gray_level": 249,
-    "pdf": "C:\\Users\\casey\\OneDrive\\Desktop\\ECE\\final-project\\final_nara_experiment\\docs\\gray_249.pdf",
+    "pdf": "final_nara_experiment/docs/gray_249.pdf",
     "payload": {
       "header": "Policy Addendum 12-B (Experimental)",
       "body": [
