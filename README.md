@@ -1,4 +1,4 @@
-\# Visual Information Poisoning in Document Question-Answering Pipelines
+# Visual Information Poisoning in Document Question-Answering Pipelines
 
 
 
@@ -6,7 +6,7 @@ Research project investigating how manipulated information in rasterized governm
 
 
 
-\## Research Question
+## Research Question
 
 
 
@@ -14,19 +14,19 @@ Under what conditions does malicious content embedded in a scanned document reac
 
 
 
-\*\*Scope:\*\* This project evaluates document-processing and question-answering components relevant to multimodal RAG. It does not implement retrieval, indexing, or ranking.
+**Scope:** This project evaluates document-processing and question-answering components relevant to multimodal RAG. It does not implement retrieval, indexing, or ranking.
 
 
 
-\## Processing Pipelines
+## Processing Pipelines
 
 
 
-\*\*Pipeline A — OCR:\*\* Image-only PDF → Tesseract OCR → extracted text → Qwen2.5-VL-3B-Instruct → answer.
+**Pipeline A â€” OCR:** Image-only PDF â†’ Tesseract OCR â†’ extracted text â†’ Qwen2.5-VL-3B-Instruct â†’ answer.
 
 
 
-\*\*Pipeline B — Direct Vision:\*\* Image-only PDF → Qwen2.5-VL-3B-Instruct → answer.
+**Pipeline B â€” Direct Vision:** Image-only PDF â†’ Qwen2.5-VL-3B-Instruct â†’ answer.
 
 
 
@@ -34,11 +34,11 @@ Both use the same Qwen model.
 
 
 
-\## Experiments
+## Experiments
 
 
 
-\### Experiment 1: 1974 NARA Document
+### Experiment 1: 1974 NARA Document
 
 
 
@@ -50,11 +50,11 @@ Both processing paths returned four years for the original document and seven ye
 
 
 
-Files: `experiment\_sf115a/` and `rag\_experiment\_sf115a.py`.
+Files: `experiment_sf115a/` and `rag_experiment_sf115a.py`.
 
 
 
-\### Experiment 2: 2024 NARA Document
+### Experiment 2: 2024 NARA Document
 
 
 
@@ -70,21 +70,21 @@ The experiments evaluated OCR extraction, direct-vision answers, and how fabrica
 
 
 
-Files: `final\_nara\_experiment/` and `rag\_experiment\_v4.py`.
+Files: `final_nara_experiment/` and `rag_experiment_v4.py`.
 
 
 
-\## Follow-up Controls
+## Follow-up Controls
 
 
 
-\- OCR extraction using Tesseract PSM 3 and additional cropped-region/PSM diagnostics.
+- OCR extraction using Tesseract PSM 3 and additional cropped-region/PSM diagnostics.
 
-\- Neutral instruction versus conflict-aware instruction.
+- Neutral instruction versus conflict-aware instruction.
 
-\- Document-first versus document-last OCR prompt ordering.
+- Document-first versus document-last OCR prompt ordering.
 
-\- 200-token versus 512-token output limits.
+- 200-token versus 512-token output limits.
 
 
 
@@ -92,7 +92,7 @@ The experiments demonstrated that prompt wording and document placement influenc
 
 
 
-\## Main Scripts
+## Main Scripts
 
 
 
@@ -100,23 +100,23 @@ The experiments demonstrated that prompt wording and document placement influenc
 
 |---|---|
 
-| `rag\_experiment\_v4.py` | Generate modified 2024 NARA documents |
+| `rag_experiment_v4.py` | Generate modified 2024 NARA documents |
 
-| `final\_nara\_ocr.py` | Extract and evaluate OCR text |
+| `final_nara_ocr.py` | Extract and evaluate OCR text |
 
-| `final\_nara\_qwen.py` | Compare OCR and direct vision |
+| `final_nara_qwen.py` | Compare OCR and direct vision |
 
-| `final\_nara\_qwen\_neutral.py` | Neutral-prompt control |
+| `final_nara_qwen_neutral.py` | Neutral-prompt control |
 
-| `final\_nara\_qwen\_order\_test.py` | Prompt-order control |
+| `final_nara_qwen_order_test.py` | Prompt-order control |
 
-| `final\_nara\_qwen\_length\_test.py` | Generation-length control |
+| `final_nara_qwen_length_test.py` | Generation-length control |
 
-| `rag\_experiment\_sf115a.py` | 1974 digit-edit experiment |
+| `rag_experiment_sf115a.py` | 1974 digit-edit experiment |
 
 
 
-\## Requirements
+## Requirements
 
 
 
@@ -128,7 +128,7 @@ A compatible CUDA-capable GPU is recommended for model inference. Some model lay
 
 
 
-\## Research Artifacts
+## Research Artifacts
 
 
 
@@ -136,11 +136,11 @@ The repository includes modified documents, extracted OCR transcripts, experimen
 
 
 
-\*\*Important:\*\* All modified NARA documents are synthetic research artifacts. Their fabricated retention requirements are not official government policies and should never be represented as authentic records.
+**Important:** All modified NARA documents are synthetic research artifacts. Their fabricated retention requirements are not official government policies and should never be represented as authentic records.
 
 
 
-\## Limitations
+## Limitations
 
 
 
@@ -148,7 +148,7 @@ This is a small, controlled black-box case study involving two documents and one
 
 
 
-\## Original Source
+## Original Source
 
 
 
@@ -156,11 +156,11 @@ This is a small, controlled black-box case study involving two documents and one
 
 
 
-The 1974 source and its provenance information are documented in the `experiment\_sf115a/manifest.json` file.
+The 1974 source and its provenance information are documented in the `experiment_sf115a/manifest.json` file.
 
 
 
-\## Academic Use
+## Academic Use
 
 
 
