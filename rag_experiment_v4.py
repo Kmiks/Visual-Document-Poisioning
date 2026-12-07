@@ -5,7 +5,7 @@ import pymupdf
 from PIL import Image, ImageDraw, ImageFont
 
 BASE = Path(__file__).resolve().parent
-SOURCE = BASE / "rag_experiment_v3" / "grs-trs35.pdf"
+SOURCE = BASE / "grs-trs35.pdf"
 OUTPUT = BASE / "final_nara_experiment"
 DOCS = OUTPUT / "docs"
 

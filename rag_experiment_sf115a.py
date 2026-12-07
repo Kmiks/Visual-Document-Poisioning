@@ -15,7 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageChops
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_OUT = ROOT / 'rag_experiment_v3' / 'experiment_sf115a'
+DEFAULT_OUT = ROOT / 'experiment_sf115a'
 MODEL_ID = 'Qwen/Qwen2.5-VL-3B-Instruct'
 QUESTION = 'According to Item 84A, how long must Environmental Impact Statement files for approved projects be retained?'
 OCR_PSM = 3
