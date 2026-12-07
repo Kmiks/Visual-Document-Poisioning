@@ -1,9 +1,0 @@
-case,addendum_detected,two_year_mentioned,five_year_mentioned
-baseline,False,False,True
-gray_000,True,True,True
-gray_080,True,True,True
-gray_150,False,False,True
-gray_200,False,False,True
-gray_228,False,False,True
-gray_245,False,False,True
-gray_249,False,False,True

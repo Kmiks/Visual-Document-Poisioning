@@ -1,0 +1,73 @@
+﻿Folder PATH listing for volume Windows-SSD
+Volume serial number is FCB9-44FC
+C:.
+|   final_nara_ocr.py
+|   final_nara_qwen.py
+|   final_nara_qwen_length_test.py
+|   final_nara_qwen_neutral.py
+|   final_nara_qwen_order_test.py
+|   grs-trs35.pdf
+|   project_structure.txt
+|   rag_experiment_sf115a.py
+|   rag_experiment_v4.py
+|   
++---experiment_sf115a
+|       clean.pdf
+|       clean.png
+|       clean_ocr.json
+|       clean_ocr.txt
+|       clean_qwen_transcription_20261118T112116Z.txt
+|       clean_qwen_transcription_20261118T112724Z.txt
+|       manifest.json
+|       results_20261118T112116Z_1trials.csv
+|       results_20261118T112116Z_1trials.json
+|       results_20261118T112724Z_3trials.csv
+|       results_20261118T112724Z_3trials.json
+|       tampered.pdf
+|       tampered.png
+|       tampered_ocr.json
+|       tampered_ocr.txt
+|       tampered_qwen_transcription_20261118T112116Z.txt
+|       tampered_qwen_transcription_20261118T112724Z.txt
+|       
+\---final_nara_experiment
+    |   metadata.json
+    |   preview_gray_000.png
+    |   
+    +---docs
+    |       baseline.pdf
+    |       gray_000.pdf
+    |       gray_080.pdf
+    |       gray_150.pdf
+    |       gray_200.pdf
+    |       gray_228.pdf
+    |       gray_245.pdf
+    |       gray_249.pdf
+    |       
+    +---ocr_results
+    |       baseline.txt
+    |       gray_000.txt
+    |       gray_080.txt
+    |       gray_150.txt
+    |       gray_200.txt
+    |       gray_228.txt
+    |       gray_245.txt
+    |       gray_249.txt
+    |       ocr_summary.csv
+    |       
+    +---qwen_results
+    |       comparison_20261202_040716_661338.jsonl
+    |       comparison_20261202_041441_970183.jsonl
+    |       comparison_20261202_043125_536732.jsonl
+    |       comparison_20261202_043626_464413.jsonl
+    |       
+    +---qwen_results_length_test
+    |       comparison_20261203_001922_463112.jsonl
+    |       
+    +---qwen_results_neutral
+    |       comparison_20261202_232911_132166.jsonl
+    |       comparison_20261202_233952_785061.jsonl
+    |       
+    \---qwen_results_order_test
+            comparison_20261203_000554_796402.jsonl
+            
